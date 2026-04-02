@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "565196265834",
+    "project_id": "mini-olx-app-751a6",
+    "storage_bucket": "mini-olx-app-751a6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:565196265834:android:42f0a9004bc9936485ad13",
+        "android_client_info": {
+          "package_name": "com.example.mini_olx_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-KTrp62zNmNzGF2jRd6UZplrg1nSNG4k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
